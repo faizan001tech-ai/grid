@@ -1,0 +1,605 @@
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;   
+}
+.grid-container{
+    height: 200vh;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    gap: 10px;
+    background-color: #f1f1f1;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.grid-container >div{
+    border-radius: 10px;
+  
+    color:#000;
+    padding: 10px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.item1 {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    background-image: url('imgs/1.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Show gradient on .item1 hover */
+.item1:hover,
+.rounded:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/1.jpeg');
+}
+
+/* Initially hidden rounded button */
+.rounded {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #f1f1f1;
+    border-radius: 50%;
+    position: absolute; /* Keeps it inside .item1 */
+    top: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0; /* Hide initially */
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item1:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* --------------------------------------2--------------------------------- */
+
+  .item2{
+    background-image: url('imgs/2.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+    position: relative;
+    cursor: pointer;
+ 
+} 
+
+.item2:hover,
+.rounded:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/2.jpeg');
+}
+
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item2:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/* ----------------------------------------3--------------------------------- */
+
+  .item3{
+    background-image: url('imgs/3.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+    position: relative;
+    cursor: pointer;
+
+  }
+  /* Initially hidden rounded button */
+.rounded {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #f1f1f1;
+    border-radius: 50%;
+    position: absolute; /* Keeps it inside .item1 */
+    top: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0; /* Hide initially */
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    
+}
+  .item3:hover,
+.rounded:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/3.jpeg');
+}
+
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item3:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+
+
+ 
+  
+/* -----------------------------------------4---------------------------- */
+  .item4 {
+    grid-column: 4 / span 2;
+    background-image: url('imgs/banner.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+    position: relative;
+    cursor: pointer;
+  }
+ /* Initially hidden rounded button */
+ .rounded {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #f1f1f1;
+    border-radius: 50%;
+    position: absolute; /* Keeps it inside .item1 */
+    top: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0; /* Hide initially */
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+
+}
+  .item4:hover,
+.rounded:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/banner.jpg');
+}
+
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item4:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* -----------------------------------------5---------------------------- */
+  .item5{
+    background-image: url('imgs/5.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    position: relative;
+  }
+  .item5:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/5.jpg');
+}
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item5:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/* -----------------------------------------6---------------------------- */
+  .item6{
+    background-image: url('imgs/6.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    cursor: pointer;
+  }
+  .item6:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/6.jpeg');
+}
+
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item6:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* -----------------------------------------7---------------------------- */
+  .item7{
+    background-image: url('imgs/8.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    cursor: pointer;
+  }
+  .item7:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/8.jpeg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item7:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+ /* --------------------------------------8---------------------------- */
+  .item8{
+    background-image: url('imgs/7.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    position: relative;
+  }
+  .item8:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/7.jpeg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item8:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------9--------------------------- */
+  .item9{
+    background-image: url('imgs/9.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    cursor: pointer;
+  }
+  .item9:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/9.jpeg');
+}
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item9:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------10---------------------------- */ 
+  .item10{
+    background-image: url('imgs/10.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    position: relative;
+  }
+  .item10:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/10.jpeg');
+}
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item10:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ----------------------------------------11---------------------------- */
+  .item11 {
+    grid-column-start:3;
+    grid-column-end:5;
+    grid-row-start:3;
+    grid-row-end:5;
+    background-image: url('imgs/2banner.jpg!w700wp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+  .item11:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/2banner.jpg!w700wp');
+                      cursor: pointer;
+}
+.btn{
+  padding: 12px 55px;
+  color: #fff;
+    border: 1px solid #fff;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  background-color: none;
+  background: none;
+  position: relative;
+  visibility:hidden ;
+  opacity: 0; /* Hide initially */
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+  cursor: pointer;
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item11:hover .btn,
+.btn:hover {
+    visibility: visible;
+    opacity: 1;
+    color: #fff;
+    border: 1px solid #fff;
+  
+}
+.item11 .btn:hover{
+  background-color:black;
+background-color: transparent;
+
+}
+
+
+/* -----------------------------------------12---------------------------- */
+  .item12{
+    background-image: url('imgs/19.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+  }
+  .item12:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/19.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item12:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* ----------------------------------------13---------------------------- */
+  .item13 {
+    background-image: url('imgs/11.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .item13:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/11.jpg');
+}
+
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item13:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------14---------------------------- */
+  .item14 {
+    background-image: url('imgs/14.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .item14:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/14.jpeg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item14:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------15---------------------------- */
+  .item15 {
+    background-image: url('imgs/18.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .item15:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/18.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item15:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------16---------------------------- */
+  .item16 {
+    background-image: url('imgs/20.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+  }
+  .item16:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/20.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item16:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+
+/* -----------------------------------------17---------------------------- */
+  .item17 {
+    background-image: url('imgs/21.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+  }
+  .item17:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/21.webp');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item17:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------18---------------------------- */
+  .item18 {
+    background-image: url('imgs/22.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+  }
+  .item18:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/22.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item18:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------19---------------------------- */
+  .item19 {
+    background-image: url('imgs/23.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .item19:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/23.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item19:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------20---------------------------- */
+  .item20 {
+    background-image: url('imgs/24.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .item20:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/24.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item20:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* -----------------------------------------21---------------------------- */
+  .item22{
+    grid-column-start:1;
+    grid-column-end:3;
+    background-image: url('imgs/banner3.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: center; */
+    cursor: pointer;
+    position: relative;
+  }
+
+
+  .item22:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/banner3.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item22:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------22---------------------------- */
+  .item23 {
+    background-image: url('imgs/25.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+  }
+  .item23:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/25.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item23:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* -----------------------------------------24---------------------------- */
+  .item24 {
+    background-image: url('imgs/26.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+  }
+  .item24:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/26.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item24:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
+/* -----------------------------------------25---------------------------- */
+  .item21{
+    grid-column: 5;
+    grid-row: 5 / span 2;
+    background-image: url('imgs/banner4.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+    
+  }
+  .item21:hover {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.5)), 
+                      url('imgs/banner4.jpg');
+}
+/* Show .rounded when hovering .item1 or .rounded itself */
+.item21:hover:hover .rounded,
+.rounded:hover {
+    visibility: visible;
+    opacity: 1;
+}
